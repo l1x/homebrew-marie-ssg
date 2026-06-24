@@ -1,13 +1,13 @@
 class MarieSsg < Formula
   desc "A fast static site generator that converts markdown with TOML metadata into HTML"
-  homepage "https://github.com/l1x/marie-ssg"
-  version "1.6.0"
+  homepage "https://github.com/vectorian-rs/marie-ssg"
+  version "1.7.0"
   license "MIT"
 
   depends_on arch: :arm64
 
-  url "https://github.com/l1x/marie-ssg/releases/download/v1.6.0/marie-ssg-aarch64-apple-darwin.tar.gz"
-  sha256 "846048a0deb1fe8dd1115237325e06a1be177fadf12249ea5eb5371191b8e485"
+  url "https://github.com/vectorian-rs/marie-ssg/releases/download/v1.7.0/marie-ssg-aarch64-apple-darwin.tar.gz"
+  sha256 "c7485efe190321d3c9678738036d6dca88686876706dd1ae5ae4e72875b233d3"
 
   def install
     bin.install "marie-ssg"
